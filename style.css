@@ -12,6 +12,19 @@ font-size: 22px;
 
 }
 }
+h3 {
+font-family: 'Times New Roman', Times, serif;
+color: #ffffff	;
+text-align: center;
+font-size: 22px;
+}
+
+h4 {
+font-family: 'Times New Roman', Times, serif;
+color: #ffffff	;
+text-align: center;
+font-size: 22px;
+}
 .navbar {
     list-style: none; /* Remove bullet points */
     margin: 0;
